@@ -1,4 +1,10 @@
+import pytest
+from shopping_cart import ShoppingCart
 
+
+@pytest.fixture
+def cart():
+    return ShoppingCart()
 
 def test_add_new_item(cart):
     pass
